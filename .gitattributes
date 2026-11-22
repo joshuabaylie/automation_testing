@@ -1,0 +1,14 @@
+# Preserve Linux line endings for shell scripts
+*.sh text eol=lf
+
+# Standardize Python source files
+*.py text eol=lf
+
+# Markdown documentation
+*.md text
+
+# PowerShell scripts
+*.ps1 text
+
+# Binary firmware
+*.bin binary

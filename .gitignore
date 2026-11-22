@@ -1,0 +1,42 @@
+
+# ==========================================
+# AUTOMATION TESTING - GIT IGNORE RULES
+# ==========================================
+
+# Python virtual environments
+esptool-env/
+.venv/
+venv/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Credentials and sensitive information
+wifi_credentials.py
+.env
+.env.*
+
+# Generated log files
+*.log
+
+# Serial telemetry data
+sensor_data.csv
+
+# VS Code workspace settings
+.vscode/
+
+# ESP32 firmware binaries
+*.bin
+
+# Local repository reference files
+repository_link.txt
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Python test and build artifacts
+.pytest_cache/
+dist/
+build/
