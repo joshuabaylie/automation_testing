@@ -6,65 +6,43 @@
 
 
 
-This repository contains a collection of scripting and automation projects developed as part of my coursework in Information Technology and Cyber Security.
+This repository contains hands-on projects developed while studying scripting, automation, networking, and embedded systems. Each project demonstrates practical applications of programming, system administration, or hardware integration.
 
 
 
-The projects demonstrate practical applications of Python, Bash, PowerShell, and MicroPython for system administration, monitoring, hardware integration, and task automation.
+\### Project Directory
 
 
 
-\## Project Directory
+| Project | Technologies | Description |
+
+|---|---|---|
+
+| \[01 - NOC Health Monitor](Projects/01-NOC-Health-Monitor/) | Bash, Linux, Cron | Automated system health monitoring, resource evaluation, and persistent logging. |
+
+| \[02 - Serial Data Logger](Projects/02-Serial-Data-Logger/) | Python, PySerial, ESP32 | Collects serial telemetry from an ESP32, timestamps incoming readings, and saves them to a CSV file. |
+
+| \[03 - IoT Web Gateway](Projects/03-ESP32-Projects/IoT-Web-Gateway/) | MicroPython, ESP32, HTTP, HTML/CSS | Hosts an interactive web dashboard for remotely controlling an LED through Wi-Fi. |
 
 
 
-\### 01 — NOC Health Monitor
+\### Repository Organization
 
 
 
-\*\*Technologies:\*\* Bash, Linux, Git
+Projects are organized into numbered directories based on their assignment or technology category. Individual project folders contain source code and supporting documentation.
 
 
 
-A Linux system monitoring script that collects CPU load, available memory, and disk usage, evaluates system health, and records timestamped results in a persistent log file.
+\### Version Control
 
 
 
-\[View Project](Projects/01-NOC-Health-Monitor/)
+Git is used to track project development, while GitHub provides remote storage and access to completed assignments.
 
 
 
-\### 02 — Serial Data Logger
-
-
-
-\*\*Technologies:\*\* Python, MicroPython, ESP32, PySerial
-
-
-
-A serial telemetry pipeline that receives simulated temperature data from an ESP32, timestamps each reading, and stores the results in a CSV file.
-
-
-
-\[View Project](Projects/02-Serial-Data-Logger/)
-
-
-
-\## Additional Projects
-
-
-
-Additional projects involving ESP32 microcontrollers, network monitoring, PowerShell administration, and automation will be added as development progresses.
-
-
-
-\## Repository Organization
-
-
-
-Each project has its own directory containing source code and documentation. Generated logs, telemetry files, virtual environments, and credentials are excluded from version control.
-
-
+Sensitive credentials, virtual environments, generated logs, and local telemetry data are excluded from version control through `.gitignore` rules.
 
 \## Development Environment
 
